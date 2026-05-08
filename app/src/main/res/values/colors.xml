@@ -1,0 +1,8 @@
+<resources>
+    <color name="seed">#F2C1B6</color>
+    <color name="background">#FFF8F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="primary">#C86B5A</color>
+    <color name="secondary">#7FB3A6</color>
+    <color name="tertiary">#E7B25D</color>
+</resources>
